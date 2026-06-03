@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package pay.v1;
+
+option go_package = "github.com/gin-micro/api/pay/v1;payv1";
+
+service PayService {
+  rpc GetPay (GetPayRequest) returns (GetPayResponse);
+}
+
+message GetPayRequest {
+  string pay_id = 1;
+}
+
+message GetPayResponse {
+  string pay_id   = 1;
+  string order_id = 2;
+  int32  amount   = 3;
+}

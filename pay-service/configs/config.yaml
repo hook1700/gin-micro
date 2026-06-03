@@ -1,0 +1,12 @@
+server:
+  http_port: 8083
+  grpc_port: 50053
+  service_name: pay-service
+  host: 127.0.0.1
+
+database:
+  host: localhost
+  port: 3306
+  user: root
+  password: ""
+  name: pay_service

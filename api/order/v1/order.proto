@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package order.v1;
+
+option go_package = "github.com/gin-micro/api/order/v1;orderv1";
+
+service OrderService {
+  rpc GetOrder (GetOrderRequest) returns (GetOrderResponse);
+}
+
+message GetOrderRequest {
+  string order_id = 1;
+}
+
+message GetOrderResponse {
+  string order_id = 1;
+  string user_id  = 2;
+  int32  amount   = 3;
+}
